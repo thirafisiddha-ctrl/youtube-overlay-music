@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-14T10:51:41.640Z",
+  "packs": [
+    {
+      "id": "city-pop",
+      "name": "City Pop",
+      "tracks": [
+        {
+          "id": "city-pop-corner-with-the-sea-view",
+          "fileName": "City Pop - Corner with the Sea View.mp3",
+          "title": "City Pop - Corner with the Sea View",
+          "size": 6206529,
+          "sha256": "6fc9c066c5caa27e17e8d3161cf978ae2883e5f0e9dd248f3f2938327bf37a25"
+        },
+        {
+          "id": "city-pop-dance-for-me",
+          "fileName": "City Pop - Dance for Me.mp3",
+          "title": "City Pop - Dance for Me",
+          "size": 6840693,
+          "sha256": "3bfddd2425e8bec39256de0b1a2f81e717f3b80203637a25c052ade033b06d2e"
+        },
+        {
+          "id": "city-pop-earnest-feelings",
+          "fileName": "City Pop - Earnest Feelings.mp3",
+          "title": "City Pop - Earnest Feelings",
+          "size": 6681145,
+          "sha256": "99e47d9ab5b96837186cfc2944e3aa2d91eebe73c7190bd5eb201ecf4197d67b"
+        },
+        {
+          "id": "city-pop-gateway-to-summer",
+          "fileName": "City Pop - Gateway to Summer.mp3",
+          "title": "City Pop - Gateway to Summer",
+          "size": 4787258,
+          "sha256": "f143168a596ef5b5cea3c1c025cd942fe429277f04df2c380a91bbdc31b05d97"
+        },
+        {
+          "id": "city-pop-like-a-dream",
+          "fileName": "City Pop - Like a Dream.mp3",
+          "title": "City Pop - Like a Dream",
+          "size": 6840693,
+          "sha256": "b9779acfa3b4be08b0d86295b463bf94103f6dc185835f17552e4f9245652cae"
+        },
+        {
+          "id": "city-pop-midnight-highway",
+          "fileName": "City Pop - Midnight Highway.mp3",
+          "title": "City Pop - Midnight Highway",
+          "size": 5441593,
+          "sha256": "2f3e5f0f8f0a0102f267afb3de286d1b6232265b5a45be99ca00f7d646f195f4"
+        },
+        {
+          "id": "city-pop-night-flight",
+          "fileName": "City Pop - Night Flight.mp3",
+          "title": "City Pop - Night Flight",
+          "size": 6658677,
+          "sha256": "867baa3e273cdc8bfc0c36039d06bc298be51031f3b727fc2ec472a407bada1d"
+        },
+        {
+          "id": "city-pop-party-in-the-city",
+          "fileName": "City Pop - Party in the City.mp3",
+          "title": "City Pop - Party in the City",
+          "size": 6704762,
+          "sha256": "6ef02c69978dde5ef73055f1c24c6342380ecc1c6a68e974b647bc72e217d987"
+        },
+        {
+          "id": "city-pop-september-seaside",
+          "fileName": "City Pop - September Seaside.mp3",
+          "title": "City Pop - September Seaside",
+          "size": 6663290,
+          "sha256": "26ea46580c94048cc7c8ae2b7351f1182c5e591a2e1e428cf5eab42ade44be52"
+        },
+        {
+          "id": "city-pop-twilight-coastline",
+          "fileName": "City Pop - Twilight Coastline.mp3",
+          "title": "City Pop - Twilight Coastline",
+          "size": 6577467,
+          "sha256": "86ee2f01ec48188e714dbfc4d085c295044c6a95bf0fe134a45b29277bf05b17"
+        }
+      ]
+    },
+    {
+      "id": "cyberpunk",
+      "name": "Cyberpunk",
+      "tracks": [
+        {
+          "id": "cyberpank-arasaka-security-protocol",
+          "fileName": "Cyberpank - Arasaka Security Protocol.mp3",
+          "title": "Cyberpank - Arasaka Security Protocol",
+          "size": 4737155,
+          "sha256": "cc16a91f8a325dae5510867672c764d3beaab1e74f24d0b01d02078114e1b0af"
+        },
+        {
+          "id": "cyberpank-threat-detected",
+          "fileName": "Cyberpank - Threat Detected.mp3",
+          "title": "Cyberpank - Threat Detected",
+          "size": 4888057,
+          "sha256": "7ece826e7e15074949413df964887387a8388cc5f3768a49872444080b5c5c51"
+        }
+      ]
+    },
+    {
+      "id": "ff7-remake",
+      "name": "FF7 Remake",
+      "tracks": [
+        {
+          "id": "nobuo-uematzu-aerith-s-theme",
+          "fileName": "Nobuo Uematzu - Aerith's Theme.mp3",
+          "title": "Nobuo Uematzu - Aerith's Theme",
+          "size": 3511420,
+          "sha256": "69f78bab2a61cd29e50af7d31d98ce4c42220534062f0834f0830e7f26960b8d"
+        },
+        {
+          "id": "nobuo-uematzu-bells-of-hope",
+          "fileName": "Nobuo Uematzu - Bells of Hope.mp3",
+          "title": "Nobuo Uematzu - Bells of Hope",
+          "size": 4610427,
+          "sha256": "a9ac534b5ec43cb561a67367eaa3620eaac5beb9589137df956a5c98d95c4a90"
+        },
+        {
+          "id": "nobuo-uematzu-memories-of-sector-7",
+          "fileName": "Nobuo Uematzu - Memories of Sector 7.mp3",
+          "title": "Nobuo Uematzu - Memories of Sector 7",
+          "size": 6527362,
+          "sha256": "719ab651736da6fba089a858cc53c5634d2af4896c2abed403ab73b4aabdc13e"
+        },
+        {
+          "id": "nobuo-uematzu-the-shinobi-s-journey",
+          "fileName": "Nobuo Uematzu - The Shinobi's Journey.mp3",
+          "title": "Nobuo Uematzu - The Shinobi's Journey",
+          "size": 4682435,
+          "sha256": "e03606a9d2c5696c42139fcec71485b0b405a961d99ccc1bdb7488b3ae755a25"
+        },
+        {
+          "id": "nobuo-uematzu-tifa-s-theme",
+          "fileName": "Nobuo Uematzu - Tifa's Theme.mp3",
+          "title": "Nobuo Uematzu - Tifa's Theme",
+          "size": 3746426,
+          "sha256": "bcd3fb0f208e0161f99ad375232bbe34af25e4fb491e3a5cf8b0dee9859fb732"
+        },
+        {
+          "id": "nobuo-uematzu-wutai",
+          "fileName": "Nobuo Uematzu - Wutai.mp3",
+          "title": "Nobuo Uematzu - Wutai",
+          "size": 4528627,
+          "sha256": "de3349148161a8161e75c95a4981abe8c7123283c48db82ac66469ecf466710e"
+        }
+      ]
+    },
+    {
+      "id": "game-chill",
+      "name": "Game Chill",
+      "tracks": [
+        {
+          "id": "game-chill-breezy-afternoon-menu",
+          "fileName": "Game Chill - Breezy Afternoon Menu.mp3",
+          "title": "Game Chill - Breezy Afternoon Menu",
+          "size": 5996864,
+          "sha256": "9a18cfaa2852b9a35e33c00a4bd60643fd4ab252395c6450b356633dd2330f94"
+        },
+        {
+          "id": "game-chill-cozy-kart-lobby",
+          "fileName": "Game Chill - Cozy Kart Lobby.mp3",
+          "title": "Game Chill - Cozy Kart Lobby",
+          "size": 3074234,
+          "sha256": "961fdd0ad6bb33db8e8719a4e281081b524fac6de6ee7c8b0be4286bd68ab5f5"
+        },
+        {
+          "id": "game-chill-morning-in-the-hamlet",
+          "fileName": "Game Chill - Morning in the Hamlet.mp3",
+          "title": "Game Chill - Morning in the Hamlet",
+          "size": 4243520,
+          "sha256": "3adfeeb4085fb714381dcc0f92895f9d1d9985bb5923589058a969139024cfc1"
+        },
+        {
+          "id": "game-chill-quiet-village",
+          "fileName": "Game Chill - Quiet Village.mp3",
+          "title": "Game Chill - Quiet Village",
+          "size": 4219896,
+          "sha256": "2cead5bb11dbbae949bafdd5a9b59ddc1a92adf5c502f20d30703431dab27f2b"
+        }
+      ]
+    },
+    {
+      "id": "gta-6",
+      "name": "GTA 6",
+      "tracks": [
+        {
+          "id": "city-must-be-burning-gorigori",
+          "fileName": "City Must Be Burning - GoriGori.mp3",
+          "title": "City Must Be Burning - GoriGori",
+          "size": 9666517,
+          "sha256": "0d19fbecc7214535f7ddff4d87f5eaae3a5927f021dbee00ea1e55ea3bdc58fd"
+        },
+        {
+          "id": "miami-rude-impala",
+          "fileName": "Miami - Rude Impala.mp3",
+          "title": "Miami - Rude Impala",
+          "size": 11173702,
+          "sha256": "03f94a7be40a830177f61811b0698157e8f8af62000a60543e348f9893bec555"
+        },
+        {
+          "id": "miami-heat-dua-sleepa",
+          "fileName": "Miami Heat - Dua Sleepa.mp3",
+          "title": "Miami Heat - Dua Sleepa",
+          "size": 9410187,
+          "sha256": "e12521519b9f41add4f3cfb3bc68d0ea03c5c0975d7656dc39d48c39d07bbc8b"
+        },
+        {
+          "id": "midnight-attraction-weekdays",
+          "fileName": "Midnight Attraction - Weekdays.mp3",
+          "title": "Midnight Attraction - Weekdays",
+          "size": 9746196,
+          "sha256": "09307a7a8e73c0bcaef5e7c082d59ccdd62be9ad02609332db9ac4bf397a9d39"
+        },
+        {
+          "id": "tentacion-good-bunny",
+          "fileName": "Tentación - Good Bunny.mp3",
+          "title": "Tentación - Good Bunny",
+          "size": 5583626,
+          "sha256": "992a8f2e7ab70e362885b2b7c1914e83c75f333f124db5b2e028db5f18fb9541"
+        },
+        {
+          "id": "when-i-come-for-ya-green-night",
+          "fileName": "When I Come For Ya - Green Night.mp3",
+          "title": "When I Come For Ya - Green Night",
+          "size": 6852755,
+          "sha256": "06740144cd5c20681b6aba98aabf06fe70634e365ee5d0b19f9b9fa4cab15ab0"
+        }
+      ]
+    },
+    {
+      "id": "lofi-chill",
+      "name": "Lofi Chill",
+      "tracks": [
+        {
+          "id": "city-pop-aqua-and-orange",
+          "fileName": "City Pop - Aqua and Orange.mp3",
+          "title": "City Pop - Aqua and Orange",
+          "size": 4081080,
+          "sha256": "c749ca2650404fa8dcd568a4491a0472a97fba90c607d41903b9ed095dbee6ab"
+        },
+        {
+          "id": "city-pop-rain-in-shinjuku",
+          "fileName": "City Pop - Rain in Shinjuku.mp3",
+          "title": "City Pop - Rain in Shinjuku",
+          "size": 5128249,
+          "sha256": "c3863f6dbbf2f3dab0125d2643658fbb3c790338e939ae14f7704b83d9d3aa42"
+        },
+        {
+          "id": "lofi-chill-coffee-and-rain",
+          "fileName": "Lofi Chill - Coffee and Rain.mp3",
+          "title": "Lofi Chill - Coffee and Rain",
+          "size": 4409402,
+          "sha256": "bebed07603177ef614542d682887a2c780c4897b6811174d63bf20b768e224de"
+        },
+        {
+          "id": "lofi-chill-raindrops-on-the-keyboard",
+          "fileName": "Lofi Chill - Raindrops on the Keyboard.mp3",
+          "title": "Lofi Chill - Raindrops on the Keyboard",
+          "size": 3905988,
+          "sha256": "d4371049199b7f833b944942a7fdcddff3e9c53db59ec7d946689a5410f4c31c"
+        }
+      ]
+    },
+    {
+      "id": "lofi-jujubest",
+      "name": "Lofi Jujubest",
+      "tracks": [
+        {
+          "id": "jujubest-departure",
+          "fileName": "Jujubest - Departure.mp3",
+          "title": "Jujubest - Departure",
+          "size": 4914546,
+          "sha256": "e41e0f18bbbdc87a271e1ca5c270f62b8e3f01538c0b301ebbe482bc7e9f1b80"
+        },
+        {
+          "id": "jujubest-in-the-rain",
+          "fileName": "Jujubest - In the Rain.mp3",
+          "title": "Jujubest - In the Rain",
+          "size": 4022900,
+          "sha256": "1b5ccf745429d79660b0904b363c40e147c0147b58ab4c50c805c0433f817a38"
+        },
+        {
+          "id": "jujubest-rainy-afternoon-reflections",
+          "fileName": "Jujubest - Rainy Afternoon Reflections.mp3",
+          "title": "Jujubest - Rainy Afternoon Reflections",
+          "size": 4806276,
+          "sha256": "8b34c5e17fca35b3dade144dc04c878abd7b5ee4e0fb40d5abd58355f75c0653"
+        },
+        {
+          "id": "jujubest-river-reflection",
+          "fileName": "Jujubest - River Reflection.mp3",
+          "title": "Jujubest - River Reflection",
+          "size": 4689337,
+          "sha256": "1a863db721bef0b685e12c22b06ed7d008eb236c7bc1258a8676d2d0eff1086e"
+        }
+      ]
+    }
+  ]
+}
